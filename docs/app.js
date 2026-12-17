@@ -26,7 +26,7 @@ if(typeof document!=='undefined'){
   const render=(label='',type='')=>{
     const m=measure(rows,settings());
     $('kpis').innerHTML=keys.map(k=>'<div><dt>'+names[k]+'</dt><dd data-k="'+k+'">'+fmt(m[k])+'</dd></div>').join('');
-    $('hist').innerHTML=m.bins.map((n,i)=>'<div class="bar"><span>'+(i===5?'120+':24*i+'–'+(24*i+23))+' h</span><div class="rail"><i style="width:'+100*n/Math.max(1,...m.bins)+'%"></i></div><b>'+fmt(n)+'</b></div>').join('');
+    $('hist').innerHTML=m.bins.map((n,i)=>'<button type="button" class="bar" data-band="'+i+'" aria-pressed="false"><span>'+(i===5?'120+':24*i+'–'+(24*i+23))+' h</span><span class="rail" aria-hidden="true"><i style="width:'+100*n/Math.max(1,...m.bins)+'%"></i></span><b>'+fmt(n)+'</b></button>').join('');
     $('delta').textContent=m.cases===0?'No matching cases. Rates unavailable; loosen a scope filter.':!previous?'Baseline: all cases, 72 h deadline, eligible evidence pause capped at 24 h, and 12 h review window. '+fmt(m.late)+' late; '+fmt(m.masked)+' masked under a clock reset.':label+' ('+type+'). '+keys.map(k=>names[k]+': '+fmt(previous[k])+' → '+fmt(m[k])+' cases ('+(m[k]===previous[k]?'unchanged':(m[k]>previous[k]?'+':'')+fmt(m[k]-previous[k]))+').').join(' ');
     previous=m;last=m;
   };
