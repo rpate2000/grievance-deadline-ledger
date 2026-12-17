@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="350" viewBox="0 0 840 350" role="img" aria-labelledby="title">
+<title id="title">Grievance Deadline Ledger: 72 hour synthetic audit</title><rect width="840" height="350" fill="#f9f1e5"/><rect width="840" height="98" fill="#edc1d3"/>
+<g fill="#292539" font-family="Georgia"><text x="32" y="42" font-size="31">Grievance Deadline Ledger</text><text x="32" y="69" font-size="17">72-hour deadline · full 1.2M case audit · synthetic</text></g>
+<g font-family="system-ui" font-size="16" fill="#292539"><text x="32" y="135">Late · no pause</text><text x="32" y="202">Late · capped evidence pause</text><text x="32" y="269">Masked · no-pause clock reset</text><text x="720" y="160">941,022</text><text x="720" y="227">760,054</text><text x="720" y="294">413,475</text></g>
+<g fill="#733c68"><rect x="32" y="145" width="665" height="19" rx="4"/><rect x="32" y="212" width="537.117" height="19" rx="4"/><rect x="32" y="279" width="292.198" height="19" rx="4"/></g></svg>

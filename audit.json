@@ -1,0 +1,8 @@
+{
+  "events": 7200000,
+  "cases": 1200000,
+  "elapsed_hour_checksum": 15775397158,
+  "routing_clock_reset_false_pass_72h": 413475,
+  "no_pause_late_72h": 941022,
+  "evidence_pause_late_72h_cap24": 760054
+}
