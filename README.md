@@ -37,3 +37,9 @@ Open http://localhost:8000 for the demo. Optional: `python ledger.py --csv event
 | Reporting and visual analytics | [Dashboard source](docs/index.html): 6 control inputs, immediate change summary, exact distinct elapsed-hour bands and data export |
 
 Portfolio simulation, not actual banking performance or legal/SLA advice.
+
+## Dashboard redesign
+
+A four-state transition readout compares the same cases against the reference clock. The region-by-complaint matrix opens the relevant audit detail.
+
+[Open the updated dashboard](https://rydham-ops-dec18.vercel.app/grievance-deadline-ledger/) · [Design notes](docs/design-notes.md)
