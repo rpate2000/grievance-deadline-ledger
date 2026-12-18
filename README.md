@@ -40,6 +40,6 @@ Portfolio simulation, not actual banking performance or legal/SLA advice.
 
 ## Dashboard redesign
 
-A four-state transition readout compares the same cases against the reference clock. The region-by-complaint matrix opens the relevant audit detail.
+An adjudication register separates decision lanes, policy and cohort evidence. An actual Bklit Sankey shows cases moving between the same-scope reference and selected policy; the exact count list remains available without the chart.
 
-[Open the updated dashboard](https://rydham-ops-dec18.vercel.app/grievance-deadline-ledger/) · [Design notes](docs/design-notes.md)
+[Open the redesigned dashboard](https://rydham-ops-dec18.vercel.app/grievance-deadline-ledger/) · [Design notes](docs/design-notes.md)
