@@ -43,3 +43,12 @@ Portfolio simulation, not actual banking performance or legal/SLA advice.
 An adjudication register separates decision lanes, policy and cohort evidence. An actual Bklit Sankey shows cases moving between the same-scope reference and selected policy; the exact count list remains available without the chart.
 
 [Open the redesigned dashboard](https://rydham-ops-dec18.vercel.app/grievance-deadline-ledger/) · [Design notes](docs/design-notes.md)
+
+## Guided policy comparison pilot
+
+Try the 48-, 72- and 96-hour presets. A preset changes only the deadline; region, complaint type, intake window, evidence pause and warning settings stay fixed. The baseline-to-selected cross-tab and the original CSV still use the original synthetic model.
+
+- GetDesign ClickHouse direction and token system; Watermelon Capitalio/Gridline used as layout references, not installed runtime code.
+- shadcn/ui Button for presets, Kokonut Scroll Index for the reading guide, and React Bits CountUp for the visual transition count. The accessible value is exact immediately.
+- Bklit Sankey plus original exact count list for the flow; GSAP animates the summary; Lenis runs only for the opt-in evidence jump and uses the GSAP ticker. Reduced motion skips the count tween and uses a native jump.
+- Authoring source: `docs/pilot-source`. The static distribution is bundled from React 19.1.1, Motion 12.23.24, d3-sankey 0.12.3, Lenis 1.3.31, official shadcn/Kokonut/Bklit components and React Bits CountUp. To rebuild, install the verified registry components under the `@/` aliases referenced in the sources, resolve Lenis to its ESM distribution, and bundle the React entry using esbuild with JSX automatic runtime. The prebuilt verified bundle is `docs/toolkit.js`. Upstream notices sit alongside it.
